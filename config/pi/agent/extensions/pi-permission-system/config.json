@@ -27,7 +27,7 @@
       "*": "ask",
       "~/projects": "allow",
       "~/projects/*": "allow",
-      "~/.supacode/repos/*": "allow",
+      "/Users/danstewart/.herdr/worktrees/*": "allow",
       "/tmp/*": "allow",
       "~/.agent/diagrams": "allow"
     },
