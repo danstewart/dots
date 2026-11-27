@@ -35,7 +35,14 @@
   "tuiMode": "fullscreen",
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-permission-classifier\",\"scope\":\"user\"}": "0.6.1",
+<<<<<<< Updated upstream
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.2.0",
+||||||| Stash base
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0",
+    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.4"
+=======
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.2.1",
+>>>>>>> Stashed changes
     "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.7"
   }
 }
