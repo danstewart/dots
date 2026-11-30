@@ -21378,20 +21378,6 @@ declare module "gpui-base" {
     render: (range: ItemRange, cx: Context) => Element[],
   ): NativeElement;
 
-  /** A plain scroll area's position. Create in init() and attach with track_scroll. */
-  export interface ScrollHandle {
-    /** Reveal the zero-based direct child with the smallest scroll needed.
-     * Works on plain overflow_*_scroll and overflow_*_scrollbar elements.
-     * Requests are consumed once, after layout; already visible children stay put.
-     */
-    scroll_to_item(index: number): void;
-    /** Releases the handle. Using it afterwards throws. */
-    release(): boolean;
-  }
-
-  /** Create in init() and attach with track_scroll(handle). */
-  export const ScrollHandle: { new: () => ScrollHandle };
-
   /**
    * Where a scroll area is, read from its handle. Lengths are in the pixels a
    * script writes, so a row written `.h(30)` moves `offset()` by 30 at any zoom.
@@ -21594,11 +21580,6 @@ declare module "gpui-base" {
     /** Replaces the selection with `text`, as typing would (one undo step). */
     replace(text: string): void;
     on(event: "change" | "submit" | "focus" | "blur" | "paste_other", handler: (event: InputEvent, cx: Context) => void): boolean;
-<<<<<<< Updated upstream
-    /** Moves the keyboard onto the editor. */
-    focus(): void;
-||||||| Stash base
-=======
     /** Changes the indent once the file's style is known. `hard_tabs` defaults to false. */
     set_tab_size(tab_size: number, hard_tabs?: boolean): void;
     /** Moves the keyboard onto the editor. */
@@ -21611,7 +21592,6 @@ declare module "gpui-base" {
     /** Wraps long lines instead of scrolling sideways, keeping the text and selection. */
     set_soft_wrap(wrap: boolean): void;
     /** Frees the state; it can't be read or drawn afterwards. Not a blur. */
->>>>>>> Stashed changes
     release(): boolean;
   }
   export const EditorState: {
@@ -22449,14 +22429,8 @@ declare module "herdr" {
    * New spaces and tabs take focus by default. Boolean focus: false keeps the shown
    * space, selected tab and keyboard focus; background tabs are appended in creation order.
    * With no space shown, a new space is shown even with focus: false.
-<<<<<<< Updated upstream
-   * Panes: pane.split {direction: "right" | "down", pane?}, pane.close {pane?}, pane.zoom {pane?},
-||||||| Stash base
-   * Panes: pane.split {direction: "right" | "down", pane?}, pane.close {pane?}, pane.zoom {pane?},
-=======
    * Panes: pane.split {direction: "right" | "down", pane?}, pane.close {pane?}, pane.zoom {pane?}, pane.rename {pane?, name},
    *   pane.resize {direction, pane?, px?},
->>>>>>> Stashed changes
    *   pane.focus {pane | terminal}, pane.go {direction}, pane.swap {pane?, direction | target}.
    *   Pane menus get target { pane, terminal }.
    * Terminals: terminal.open {argv?, folder?, place?: "tab" | "right" | "down"}, terminal.kill {terminal},
@@ -22714,17 +22688,6 @@ declare module "herdr" {
    *  when the text changes, not on every render. */
   export function setBadge(text: string | null): null;
 
-  /** Sets the OS window's title, which window switchers, taskbars and time trackers read. The last
-   *  call wins, whichever mod made it; null restores "Herdr". It doesn't outlive the app, so set it
-   *  again when your mod starts. Call it when the title changes, not on every render. */
-  export function setWindowTitle(title: string | null): null;
-
-  /** Sets the badge on the app's icon: the red label on the macOS Dock icon, e.g. how many agents
-   *  need you. The last call wins, whichever mod made it; null or "" clears it. Other platforms
-   *  ignore it for now. It doesn't outlive the app, so set it again when your mod starts. Call it
-   *  when the text changes, not on every render. */
-  export function setBadge(text: string | null): null;
-
   /** For a floating mod: where it sits now. `vertical` on the left/right edges, horizontal on
    *  top/bottom; while dragged, where it would land. `hovered` is true while the pointer is on it
    *  (or it's dragged); a `peek` drawer is open then. Null for mods that don't float. */
@@ -22915,13 +22878,7 @@ declare module "herdr" {
    * Idle watches may be reclaimed to make room; reload when starting a watch.
    * Call cancel() on the returned promise when you stop showing the folder.
    * It resolves with [] and releases this call; other callers keep watching.
-<<<<<<< Updated upstream
-   * Closing a mod copy cancels its pending calls. Files also refreshes on its 10-second timer.
-||||||| Stash base
-   * Shared by every mod. Files also refreshes on its 10-second timer.
-=======
    * Closing a mod copy cancels its pending calls. Files and Changes also poll while focused.
->>>>>>> Stashed changes
    *   cx.spawn(async (cx) => { for (;;) { await watchFolder(dir); this.reload(); cx.notify(); } });
    * Watch what you show, not a whole home folder (node_modules is a lot of events).
    */
