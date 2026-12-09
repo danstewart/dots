@@ -7,7 +7,7 @@
   "fullscreenExitOutput": "resume-hint",
   "fullscreenScrollbar": "auto",
   "hideThinkingBlock": true,
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "modelThinkingLevels": {
     "ollama/glm-5.3-flash:cloud": "off",
     "openai-codex/gpt-5.6-luna": "medium",
@@ -34,8 +34,8 @@
   "theme": "dark",
   "tuiMode": "fullscreen",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-permission-classifier\",\"scope\":\"user\"}": "0.7.0",
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.1.0",
-    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.8"
+    "{\"source\":\"npm:pi-permission-classifier\",\"scope\":\"user\"}": "0.7.2",
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "47.0.0",
+    "{\"source\":\"npm:pi-open-tui\",\"scope\":\"user\"}": "0.4.10"
   }
 }
