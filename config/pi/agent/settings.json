@@ -24,7 +24,8 @@
     "npm:pi-open-tui",
     "npm:pi-mermaid",
     "https://github.com/ayghri/i-have-adhd",
-    "npm:pi-hermes-memory"
+    "npm:pi-hermes-memory",
+    "npm:pi-lsp"
   ],
   "showHardwareCursor": true,
   "steeringMode": "one-at-a-time",
