@@ -68,8 +68,13 @@
     # shipped mods, layouts, AGENTS.md, .d.ts and icons.
     "herdr/keys.json": "$HOME/.config/herdr-app/keys.json",
     "herdr/settings.json": "$HOME/.config/herdr-app/settings.json",
-    "herdr/layouts/main-plus.json": "$HOME/.config/herdr-app/layouts/main-plus.json",
-    "herdr/mods/tabs-plus": "$HOME/.config/herdr-app/mods/tabs-plus",
+    "herdr/layouts/Herdr-Plus.json": "$HOME/.config/herdr-app/layouts/Herdr-Plus.json",
+    "herdr/mods/sheet-tabs-mid": "$HOME/.config/herdr-app/mods/sheet-tabs-mid",
+    "herdr/themes/dracula.json": "$HOME/.config/herdr-app/themes/dracula.json",
+    "herdr/themes/nord.json": "$HOME/.config/herdr-app/themes/nord.json",
+    "herdr/themes/catppuccin-mocha.json": "$HOME/.config/herdr-app/themes/catppuccin-mocha.json",
+    "herdr/themes/tokyo-night.json": "$HOME/.config/herdr-app/themes/tokyo-night.json",
+    "herdr/themes/gruvbox-dark.json": "$HOME/.config/herdr-app/themes/gruvbox-dark.json",
   },
   "skills": {
     "agents/skills/local-review": "$HOME/.agents/skills/local-review",
